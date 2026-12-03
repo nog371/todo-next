@@ -1,0 +1,27 @@
+{
+  "name": "todo-next",
+  "version": "1.0.0",
+  "private": true,
+  "description": "やること：Next.js で作った TODO リスト",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nog371/todo-next.git"
+  },
+  "homepage": "https://github.com/nog371/todo-next#readme",
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
